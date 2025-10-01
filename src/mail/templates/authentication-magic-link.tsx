@@ -22,7 +22,7 @@ export function AuthenticationMagicLinkTemplate({
   userEmail,
   authLink,
 }: AuthenticationMagicLinkTemplateProps) {
-  const previewText = `Faça login na Pizza Shop`
+  const previewText = `Sign in to Pizza Shop`
 
   return (
     <Html>
@@ -35,10 +35,10 @@ export function AuthenticationMagicLinkTemplate({
               <span className="text-2xl">🍕</span>
             </Section>
             <Heading className="text-black text-[24px] font-normal text-center p-0 my-[30px] mx-0">
-              Faça login na Pizza Shop
+              Sign in to Pizza Shop
             </Heading>
             <Text className="text-black text-[14px] leading-[24px]">
-              Você solicitou um link para login na Pizza Shop através do email{' '}
+              You requested a sign-in link for Pizza Shop using the email{' '}
               {userEmail}.
             </Text>
             <Section className="text-center mt-[32px] mb-[32px]">
@@ -46,19 +46,19 @@ export function AuthenticationMagicLinkTemplate({
                 className="bg-sky-500 rounded text-white px-5 py-3 text-[12px] font-semibold no-underline text-center"
                 href={authLink}
               >
-                Entrar agora
+                Sign in now
               </Button>
             </Section>
             <Text className="text-black text-[14px] leading-[24px]">
-              ou copie a URL abaixo e cole em seu browser:{' '}
+              or copy the URL below and paste it into your browser:{' '}
               <Link href={authLink} className="text-sky-500 no-underline">
                 {authLink}
               </Link>
             </Text>
             <Hr className="border border-solid border-[#eaeaea] my-[26px] mx-0 w-full" />
             <Text className="text-[#666666] text-[12px] leading-[24px]">
-              Se você não solicitou esse link de autenticação, apenas descarte
-              esse e-mail.
+              If you didn't request this authentication link, just discard, this
+              email.
             </Text>
           </Container>
         </Body>
